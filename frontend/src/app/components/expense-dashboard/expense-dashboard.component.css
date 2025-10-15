@@ -1,0 +1,23 @@
+/* Custom styles for the dashboard component */
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom chart colors */
+.bg-blue-500 { background-color: #3b82f6; }
+.bg-green-500 { background-color: #10b981; }
+.bg-yellow-500 { background-color: #f59e0b; }
+.bg-red-500 { background-color: #ef4444; }
+.bg-purple-500 { background-color: #8b5cf6; }
+.bg-indigo-500 { background-color: #6366f1; }
+.bg-pink-500 { background-color: #ec4899; }
+.bg-gray-500 { background-color: #6b7280; }
